@@ -3,6 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
+.container{
+    background-color: rgba(174, 106, 238, 0.849) !important; 
+}
 .hstack{
     justify-content: end;
 }
