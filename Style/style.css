@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#posti{
+    font-size: 40px;
+}
+.navbar-collapse{
+    flex-grow: 0 !important;
+}
+#request{
+    border: 1px solid black;
+    border-radius: 12px;
+}
+.bg-body-tertiary{
+    background-color: white !important;
+}
+#colon{
+    margin-top: 3% !important;
+}
+.btn{
+    background-color: black;
+    color: white;
+}
+.btn:hover{
+    background-color: gray;
+}
+.colona2{
+    height: 40px;
+}
+.zoom{
+    height: 100px;
+}
+.section-title {
+    display: inline-block;
+    padding: 4px 14px;
+    background: #b9ff66;
+    border-radius: 7px;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 0;
+}
+.section-lead {
+    max-width: 560px;
+}
+.service-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 310px;
+    padding: 40px;
+    border: 1px solid #191a23;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+}
+.service-card--light{
+    background: #f3f3f3; 
+}
+.service-card--green{
+    background: #b9ff66; 
+}
+.service-card--dark { 
+    background: #191a23; 
+    color: #fff; 
+}
+.service-card--dark .service-link {
+  color: #fff;
+}
+.white span{
+    background: #fff !important;
+
+}
+.service-title {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+.service-title span {
+  background: #b9ff66;
+  color: #191a23;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.service-card--green .service-title span {
+  background: #fff;
+}
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  color: inherit;
+  font-weight: 500;
+  text-decoration: none;
+}
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #191a23;
+  color: #b9ff66;
+}
+.service-card--dark .arrow {
+  background: #fff;
+  color: #191a23;
+}
+.service-img {
+  max-width: 200px;
+  height: auto;
+}
+.hero{
+    background: #f3f3f3;
+    border-radius: 30px;
+}
+/* .color1{
+    background-color: #b9ff66;
+}
+.color2{
+    background-color: #f3f3f3;
+} */
